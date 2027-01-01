@@ -1,5 +1,5 @@
 ---
-framework_version: 1.2.0
+framework_version: 1.3.0
 ---
 
 # Candidate Profile
@@ -34,6 +34,13 @@ a hard no, not a gap to smooth over. -->
 | Language | Level | Notes |
 |----------|-------|-------|
 | [LANGUAGE] | [LEVEL, e.g. "Native" / "C2" / "B1/B2 (conversational)"] | [optional] |
+
+## Internship preferences
+<!-- Read by the India Internship Gate in 04-job-evaluation.md -->
+- **Target roles:** [YOUR_INTERNSHIP_TARGETS]
+- **Window:** [YOUR_INTERNSHIP_WINDOW]
+- **Locations and relocation:** [YOUR_INTERNSHIP_LOCATIONS]
+- **Minimum monthly stipend:** [YOUR_MINIMUM_STIPEND]
 
 ## Education
 

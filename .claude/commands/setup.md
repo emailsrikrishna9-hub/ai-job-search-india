@@ -330,6 +330,8 @@ If not, ask behavioral questions:
 - What environments to avoid
 - Commute/location constraints
 
+- **Internship preferences** (students only): target roles, the months they are free, whether they would relocate, and the lowest monthly stipend they would accept. Write the answers into `## Internship preferences` in `01-candidate-profile.md`. If they skip one, write "not stated"; never guess.
+
 ### Section 8: References (optional)
 For each reference:
 - Name, title, company, email, phone
@@ -374,7 +376,7 @@ Before writing, check that the work authorization answer has an entry for every 
 ```
 
 ### 2. Populate `01-candidate-profile.md` *(Path B and C; skip if Path A populated it)*
-Write the full candidate profile with structured sections: Identity (including Languages, with levels, and Work authorization), Education, Professional Experience, Independent Projects, Technical Skills, Publications, Awards, References.
+Write the full candidate profile with structured sections: Identity (including Languages, with levels, and Work authorization), Internship preferences, Education, Professional Experience, Independent Projects, Technical Skills, Publications, Awards, References.
 
 Whichever path ran, write the work authorization answer into the **Work authorization** line under `### Work authorization`, the same answer as in `CLAUDE.md` (item 1), whatever the line holds now. Path A asks for it as a Step A7 follow-up, after its file writes, and a profile filled in before the field existed, or rebuilt after `/reset profile`, may have no subsection or no line: add whichever is missing, with the subsection just before `### Languages`, in the same shape as item 1. Never drop a collected answer because the line was not the placeholder. The Eligibility Gate reads it.
 

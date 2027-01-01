@@ -169,6 +169,13 @@ Every skill file under `.claude/skills/job-application-assistant/` opens with a 
 | Language | Level | Notes |
 |----------|-------|-------|
 
+## Internship preferences
+<!-- Read by the India Internship Gate in 04-job-evaluation.md -->
+- **Target roles:** [YOUR_INTERNSHIP_TARGETS]
+- **Window:** [YOUR_INTERNSHIP_WINDOW]
+- **Locations and relocation:** [YOUR_INTERNSHIP_LOCATIONS]
+- **Minimum monthly stipend:** [YOUR_MINIMUM_STIPEND]
+
 ## Education
 
 ## Professional Experience
