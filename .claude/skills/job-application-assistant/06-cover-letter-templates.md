@@ -1,8 +1,22 @@
 ---
-framework_version: 1.0.6
+framework_version: 1.1.0
 ---
 
 # Cover Letter Templates and Tailoring Guide
+
+<!-- BEGIN ACTIVE-TEMPLATE (managed by /add-template - do not edit by hand) -->
+> **Active template override: `india-note`**
+>
+> A custom template is active. Where this block conflicts with the stock guidance below, this block wins. Structural advice below (tailoring, page-budget, cutting rules) still applies.
+>
+> - **Template skeleton:** `templates/cover_letters/india-note/template.html` — use this as the structural reference instead of the stock template
+> - **Manifest:** `templates/cover_letters/india-note/TEMPLATE.md` — read this for style rules and known pitfalls before drafting
+> - **Source extension:** `.html`
+> - **Compile command:** `python3 ../tools/html_to_pdf.py <file>.html` (not the command named in the stock guidance below — `/apply`'s compile step must use this instead). Run it from the output directory
+> - **Fonts:** Arial (system font)
+> - **Page limit:** exactly 1 page(s)
+> - **Output file:** `cover_letters/cover_<company>_<role>.html`
+<!-- END ACTIVE-TEMPLATE -->
 
 ## Template: Custom cover.cls (XeLaTeX)
 

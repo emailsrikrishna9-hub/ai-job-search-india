@@ -1,3 +1,19 @@
+# AI Job Search, India MBA edition
+
+A fork of [MadsLorentzen/ai-job-search](https://github.com/MadsLorentzen/ai-job-search) (MIT) for MBA and PGP students in India who are looking for internships. All credit for the framework goes to Mads Lorentzen and its contributors.
+
+What is different here:
+
+- **One-page resume and a short cover note**, printed by Chrome or Edge. No LaTeX install.
+- **An internship gate** that checks duration, start date, stipend and the real duties before scoring, and flags "Founder's Office" roles that are mostly admin work.
+- **Connected job search**, so `/scrape` can use the Indeed connector in Claude with no portal setup.
+
+**Before you run `/setup`, keep your copy private.** Setup writes your name, phone number and work history into tracked files.
+
+The original README follows.
+
+---
+
 <p align="center">
   <img src="assets/readme/hero.svg" alt="AI Job Search. Pip the courier bird carries an application along a flight path to its destination. The job search that runs on your machine." width="100%">
 </p>

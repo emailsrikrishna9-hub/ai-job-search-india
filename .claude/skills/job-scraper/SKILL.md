@@ -83,6 +83,18 @@ Run all portal CLI calls in parallel where possible using the Agent tool. Collec
 
 If a CLI tool exits with a non-zero code, log the error message and continue — do not abort the whole search.
 
+#### 1b-2. Connected job-search tools
+
+If this session has a connected job-search tool (for example the Indeed connector, with a job search and a job details tool), use it as well as the portal CLIs. It needs no `bun` and no installed portal.
+
+- Send **one plain term per call**, with the country code from the profile's location and one city per call.
+- The results have no date filter. Drop postings older than the 14-day window yourself, and keep an older one only as "possibly closed".
+- **Open the details of every posting before rating it.** Never rate from the title.
+- The same posting can come back with a different ID and link on each call, so match on company and title, not on the link.
+- On a rate limit, wait for the time it names and retry once. Report anything still unread as "not read".
+- Send only search terms and locations. Never send profile data.
+- Record these as `"source": "connector"` (a third value beside the two in the Step 4 schema) and `"portal": "<board name>"`.
+
 #### 1c. WebSearch fallback
 
 Use `WebSearch` for:

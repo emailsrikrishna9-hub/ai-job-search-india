@@ -1,5 +1,5 @@
 ---
-framework_version: 1.3.0
+framework_version: 1.4.0
 ---
 
 # Job Evaluation Framework
@@ -35,6 +35,24 @@ A role that fails this gate is not scored and not drafted. Everything below appl
 Some permits limit *hours* or *start date* (a student visa with a term-time cap, a permit that begins on graduation). Check those here, separately from the eligibility question above: they fail for different reasons and need different answers. `/setup` Step 3.4 writes the limits into the line below, replacing its value rather than adding another block, and `/reset profile` restores the placeholder. Each limit names its country, like the Work authorization entries, and applies only to postings in that country, for example `United Kingdom: 20 hours/week in term time until 2027-06`. While the line holds the placeholder, or no limit names the posting's country, skip this check. An `until` date is when that limit ends, not a permit expiry: the limit applies to work before that date and not after it. Permit expiry belongs in the Work authorization entry. Otherwise, before scoring, compare the posting's hours and start date against each limit still in force on the role's start date. A clash fails this gate the same way an eligibility failure does: do not score or draft the role, and report it to the user quoting the conflicting hours or start date from both the posting and the limit.
 
 - **Permit limits:** [YOUR_PERMIT_TIMING_LIMITS]
+
+## India Internship Gate — run before scoring
+
+For internships in India, check these against the posting's full text. Job titles are unreliable: "Founder's Office" is used for strategy roles, for executive-assistant roles and for packing orders. Read the duties first.
+
+The candidate's own limits are in the **Internship preferences** section of `01-candidate-profile.md`.
+
+| Check | Verdict |
+|---|---|
+| Asks the candidate to pay (training fee, deposit, paid certificate) | **FAIL.** Quote the line. |
+| Minimum duration is longer than the candidate's available window | **FLAG.** Score it, and give the exact question to ask the employer. |
+| Required start date is before the candidate is free | **FLAG**, or **FAIL** if the posting says the date is fixed. |
+| Stipend is below the candidate's floor, or unpaid | **FLAG.** State the amount. Compare it with living costs if the role needs relocation. |
+| Most listed duties are calendar work, cold calling, packing or posting content | Cap Career Alignment at 40, whatever the title says. |
+| Pay range is implausibly wide, or the benefits do not fit an internship | **FLAG** as needing employer verification. |
+| Posting is more than 45 days old | **FLAG** as possibly closed. Confirm on the employer's own site. |
+
+Never invent a stipend, a deadline or a conversion (PPO) offer. If the posting is silent, write "not stated".
 
 ## Language Gate — run before scoring
 
@@ -99,7 +117,7 @@ Does the role and company culture match the behavioral profile?
 ### 4. Location & Logistics (Pass/Fail + Notes)
 - Within commute range: PASS
 - Remote with occasional office: PASS
-- Requires relocation: FAIL (deal-breaker)
+- Requires relocation: FAIL (deal-breaker), unless the profile says relocation is acceptable, then FLAG with the stipend beside it
 - Frequent international travel: FLAG (discuss with user)
 
 ### 5. Career Alignment & Motivation (0-100)
