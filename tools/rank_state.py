@@ -39,6 +39,8 @@ on a usage error or a --state path that may not be written (see
 check_state_target).
 """
 
+from __future__ import annotations
+
 import argparse
 import json
 import os
